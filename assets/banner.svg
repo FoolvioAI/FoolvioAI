@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">FOOLVIO AI — Local AI meets game development</title>
+  <desc id="desc">Dark navy banner with violet and electric blue accents, and the words FOOLVIO AI.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101525"/><stop offset="1" stop-color="#17122d"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#9f75ff"/><stop offset="1" stop-color="#36bbff"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8591ba" opacity=".07"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#bg)" stroke="#333b57" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="23" fill="url(#grid)"/>
+  <rect x="60" y="59" width="7" height="200" rx="3.5" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="93" y="95" font-size="22" font-weight="700" letter-spacing="3.3" fill="#b9c9ed">LOCAL AI · GAME DEVELOPMENT</text>
+    <text x="89" y="178" font-size="78" font-weight="800" letter-spacing="-2" fill="#f3f5ff">FOOLVIO <tspan fill="url(#accent)">AI</tspan></text>
+    <text x="94" y="227" font-size="26" fill="#c9d1e6">Real builds. Honest benchmarks. One RTX 5090.</text>
+    <text x="94" y="268" font-size="16" letter-spacing="2.7" fill="#93a1c3">EXPERIMENT · MEASURE · BUILD</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linejoin="round" opacity=".84">
+    <path d="M1002 68 1115 132 1002 196 889 132Z M889 132V199L1002 263 1115 199V132 M1002 196V263" stroke="url(#accent)"/>
+    <path d="M1002 101 1057 132 1002 163 947 132Z M1002 163V196" stroke="#a8adff" opacity=".65"/>
+    <circle cx="1002" cy="68" r="5" fill="#b48cff" stroke="none"/><circle cx="1115" cy="132" r="5" fill="#36bbff" stroke="none"/><circle cx="889" cy="132" r="5" fill="#b48cff" stroke="none"/><circle cx="1002" cy="263" r="5" fill="#36bbff" stroke="none"/>
+  </g>
+</svg>
