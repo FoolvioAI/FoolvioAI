@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://www.youtube.com/@FOOLVIOAI"><strong>YouTube</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://x.com/FOOLVIOAI"><strong>X</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://www.youtube.com/watch?v=llHP5x6JqsU"><strong>Latest published build-off</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/FoolvioAI/FoolvioPixelArtistryPortfolio"><strong>3D portfolio</strong></a>
